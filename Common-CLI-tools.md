@@ -18,5 +18,5 @@ git push heroku master - build and deploy
 
 heroku pg:info - get database details
 
-heroku pg:psql - sql cli
+heroku pg:psql - start sql cli
  
